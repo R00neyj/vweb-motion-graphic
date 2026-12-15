@@ -8,10 +8,13 @@
     "render": "node scripts/render.mjs video 30 8",
     "snap": "node scripts/render.mjs snap",
     "render:short": "node scripts/render.mjs video 30 8 --short",
-    "snap:short": "node scripts/render.mjs snap --short"
+    "snap:short": "node scripts/render.mjs snap --short",
+    "render:sw": "node scripts/render.mjs video 30 8 --sw",
+    "snap:sw": "node scripts/render.mjs snap --sw"
   },
   "dependencies": {
     "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/poppins": "^5.3.1",
     "gsap": "^3.15.0",
     "playwright": "^1.63.0",
     "pretendard": "^1.3.9"
